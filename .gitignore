@@ -1,0 +1,8 @@
+node_modules/
+kitob/book.html
+kitob/book.pdf
+__pycache__/
+.env*
+*.wav
+*.mp3
+*.mp4

@@ -1,0 +1,3 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1350}});await p.goto('file://'+__dirname+'/book.html');await p.evaluate(()=>document.fonts.ready);
+console.log(await p.evaluate(()=>JSON.stringify({rows:[...document.querySelectorAll('.row')].filter(r=>r.scrollWidth>r.clientWidth||r.querySelector('.l').offsetHeight>136).map(r=>r.innerText),over:[...document.querySelectorAll('.in')].filter(e=>e.offsetHeight>1350).length})));
+await p.pdf({path:'book.pdf',width:'1080px',height:'1350px',printBackground:true});await b.close()})()

@@ -1,0 +1,175 @@
+Adiba|أديبة|a|Adabli, odobli; adabiyot ahli
+Adolat|عدالة|a|Adolat, haqqoniyat
+Afifa|عفيفة|a|Iffatli, pokiza
+Amina|أمينة|a|Ishonchli, omonatni asraydigan
+Asila|أصيلة|a|Asl, nasl-nasabi toza
+Asma|أسماء|a|Yuksak, oliy martabali
+Aziza|عزيزة|a|Aziz, qadrli
+Bahora|بهاره|f|Bahorga mansub, bahordek yashnagan
+Baraka|بركة|a|Baraka, mo'l-ko'llik
+Barno|برنا|f|Yosh, navqiron, ko'rkam
+Bashorat|بشارة|a|Xushxabar
+Basira|بصيرة|a|Ziyrak, qalb ko'zi ochiq
+Dilafruz|دل‌افروز|f|Dilni yorituvchi
+Dilbar|دلبر|f|Ko'ngilni rom etuvchi
+Dildora|دلداره|f|Ko'ngil egasi, sevikli
+Dilfuza|دلفزا|f|Dilga quvonch baxsh etuvchi
+Dilnoza|دلنازه|f|Ko'ngli nozik, nozanin
+Dilorom|دلآرام|f|Dilga orom beruvchi
+Dilrabo|دلربا|f|Dilni maftun etuvchi
+Dilshoda|دلشاده|f|Ko'ngli shod, xursand
+Dono|دانا|f|Bilimdon, oqila
+Durdona|دردانه|f|Dur donasi, bebaho
+E'zoza|إعزازه|a|E'zozlangan, hurmatli
+Farida|فريدة|a|Yagona, tengsiz
+Farzona|فرزانه|f|Dono, aql-farosatli
+Fazilat|فضيلة|a|Fazilat, yaxshi xislat
+Feruza|فیروزه|f|Feruza toshi; zafar, omad ramzi
+Fotima|فاطمة|a|Sutdan ajratilgan. Payg'ambarimiz ﷺ qizlarining ismi
+Gavhar|گوهر|f|Qimmatbaho tosh, javohir
+Go'zal|گوزل|t|Chiroyli, ko'rkam
+Gulbahor|گلبهار|f|Bahor guli
+Gulchehra|گلچهره|f|Gul yuzli
+Gulnora|گلناره|f|Anor guli
+Gulnoza|گلنازه|f|Guldek nozik
+Gulruh|گلرخ|f|Gul yuzli, gul chehrali
+Gulruxsor|گلرخسار|f|Gul yuzli
+Gulshan|گلشن|f|Gulzor, gullar makoni
+Habiba|حبيبة|a|Sevimli, suyukli
+Hafiza|حفيظة|a|Asrovchi, saqlovchi
+Hafsa|حفصة|a|Arslon bolasi. Payg'ambarimiz ﷺ ayollaridan birining ismi
+Hakima|حكيمة|a|Hikmatli, dono
+Halima|حليمة|a|Muloyim, sabrli
+Hamida|حميدة|a|Maqtovga loyiq
+Hanifa|حنيفة|a|Haq yo'lga moyil, to'g'ri e'tiqodli
+Hilola|هلالة|a|Yangi chiqqan oy, hilol
+Husniya|حسنية|a|Husnli, go'zal
+Intizor|انتظار|a|Orziqib kutilgan
+Iqbol|إقبال|a|Baxt, tole, omad
+Iroda|إرادة|a|Iroda, matonat, istak
+Jamila|جميلة|a|Chiroyli, go'zal
+Jannat|جنة|a|Jannat, bog'
+Kamola|كمالة|a|Kamolga yetgan, yetuk
+Karima|كريمة|a|Saxiy, oliyjanob
+Karomat|كرامة|a|Ulug'lik, saxovat, izzat
+Komila|كاملة|a|Mukammal, barkamol
+Latifa|لطيفة|a|Nozik, muloyim, latif
+Latofat|لطافة|a|Latofat, noziklik
+Laylo|ليلى|a|Tun; tundek qora sochli
+Lola|لاله|f|Lola guli
+Madina|مدينة|a|Shahar; Madinai Munavvara nomi
+Maftuna|مفتونة|a|Maftun bo'lgan, rom etilgan
+Mahbuba|محبوبة|a|Sevikli, mahbub
+Malika|ملكة|a|Qirolicha, malika
+Malohat|ملاحة|a|Yoqimtoylik, latofat
+Ma'mura|معمورة|a|Obod, to'kin
+Manzura|منظورة|a|Nazarga tushgan, ma'qul
+Marhabo|مرحبا|a|Xush kelibsiz, qutlov
+Maryam|مريم|a|Taqvodor, ibodatli deb izohlanadi. Iso alayhissalom onalarining ismi
+Ma'rifat|معرفة|a|Bilim, ma'rifat
+Mashhura|مشهورة|a|Mashhur, tanilgan
+Masuda|مسعودة|a|Baxtli, saodatli
+Ma'suma|معصومة|a|Begunoh, pok
+Matluba|مطلوبة|a|Istalgan, orzu qilingan
+Mavjuda|موجودة|a|Bor, mavjud
+Mavluda|مولودة|a|Tug'ilgan, dunyoga kelgan
+Mohichehra|ماه‌چهره|f|Oy yuzli
+Mohinur|ماه‌نور|f|Oy nuri
+Mohira|ماهرة|a|Mohir, usta
+Muattar|معطر|a|Xushbo'y, atirli
+Muazzam|معظم|a|Ulug', hurmatli
+Mubina|مبينة|a|Aniq, ravshan
+Muborak|مبارك|a|Muborak, qutlug'
+Muhabbat|محبة|a|Sevgi, mehr
+Mukarrama|مكرمة|a|Hurmatli, e'zozli
+Munavvar|منور|a|Nurli, yorug'
+Munira|منيرة|a|Nur sochuvchi
+Munisa|مؤنسة|a|Hamdam, ko'ngilga yaqin
+Munojot|مناجاة|a|Allohga yolvorish, dildan iltijo
+Muqaddas|مقدس|a|Pok, muqaddas
+Muslima|مسلمة|a|Musulmon ayol, Allohga bo'ysungan
+Muxlisa|مخلصة|a|Ixlosli, sodiq
+Muyassar|ميسر|a|Oson qilingan, nasib etgan
+Nafisa|نفيسة|a|Nafis, qimmatbaho
+Nafosat|نفاسة|a|Nafislik, go'zallik
+Nargiza|نرگسه|f|Nargis guli
+Nasiba|نصيبة|a|Nasiba, ulush, qismat
+Nigina|نگینه|f|Uzuk ko'zi, qimmatbaho tosh
+Nigora|نگاره|f|Suratdek go'zal, sevikli
+Nilufar|نیلوفر|f|Nilufar guli
+Nodira|نادرة|a|Noyob, kam uchraydigan
+Noila|نائلة|a|Maqsadiga erishgan
+Nozanin|نازنین|f|Nozik, nozli, suyukli
+Nozima|ناظمة|a|Tartibga soluvchi; nazm bituvchi
+Nurjahon|نورجهان|f|Jahon nuri
+Odina|آدینه|f|Juma kuni
+Omina|آمنة|a|Xotirjam, omonlikdagi. Payg'ambarimiz ﷺ onalarining ismi
+Oqila|عاقلة|a|Aqlli, oqila
+Oydin|آیدین|t|Yorug', oydin
+Oygul|آیگل|t|Oydek, guldek go'zal
+Oysha|عائشة|a|Yashovchi, hayotga to'la. Payg'ambarimiz ﷺ ayollaridan birining ismi
+Ozoda|آزاده|f|Erkin, ozod
+Parizod|پریزاد|f|Pari zotidan, paridek go'zal
+Parvina|پروینه|f|Hulkar yulduzlari
+Rahima|رحيمة|a|Mehribon, rahmdil
+Ra'no|رعنا|a|Ko'rkam, xushqomat; ra'no guli
+Rayhona|ريحانة|a|Rayhon, xushbo'y o'simlik
+Risolat|رسالة|a|Elchilik, xabar yetkazish
+Robiya|رابعة|a|To'rtinchi. Robiya Adaviya nomi bilan mashhur
+Rohat|راحة|a|Rohat, orom, xotirjamlik
+Roziya|راضية|a|Rozi, mamnun
+Ruqiya|رقية|a|Yuksalish. Payg'ambarimiz ﷺ qizlarining ismi
+Ruxsora|رخساره|f|Yuz, chehra
+Sabohat|صباحة|a|Chehrasi yorug', go'zal
+Sadoqat|صداقة|a|Sadoqat, samimiy do'stlik
+Safiya|صفية|a|Sof, saralangan. Payg'ambarimiz ﷺ ayollaridan birining ismi
+Saida|سعيدة|a|Baxtli
+Salima|سليمة|a|Sog'-omon, benuqson
+Salomat|سلامة|a|Salomatlik, omonlik
+Sanobar|صنوبر|a|Sanobar daraxti; xushqomat
+Saodat|سعادة|a|Baxt, saodat
+Sarvinoz|سروناز|f|Sarvdek nozik qomatli
+Sevara|سیوره|t|Sevimli, suyukli
+Sevinch|سیوینچ|t|Quvonch, shodlik
+Sitora|ستاره|f|Yulduz
+Soliha|صالحة|a|Solih, yaxshi amalli
+Sora|سارة|a|Shodlik beruvchi. Ibrohim alayhissalom ayollarining ismi
+Sumayya|سمية|a|Yuksak, nomi baland. Islomdagi ilk shahida
+Surayyo|ثريا|a|Hulkar, yulduzlar to'dasi
+Tabassum|تبسم|a|Tabassum, jilmayish
+Tamanno|تمنا|a|Orzu, istak
+Tohira|طاهرة|a|Pok, toza
+Umida|أميده|f|Umid, ishonch
+Vasila|وسيلة|a|Vosita, yaqinlashtiruvchi
+Vazira|وزيرة|a|Vazir ayol, maslahatchi
+Xadicha|خديجة|a|Vaqtidan erta tug'ilgan. Payg'ambarimiz ﷺ birinchi ayollarining ismi
+Xolida|خالدة|a|Mangu, boqiy
+Xosiyat|خاصية|a|Xislat, yaxshi xususiyat
+Xurshida|خورشیده|f|Quyosh, quyoshdek
+Yoqut|ياقوت|a|Yoqut, qimmatbaho qizil tosh
+Yosuman|یاسمن|f|Yosuman guli
+Yulduz|یولدوز|t|Yulduz
+Zahro|زهراء|a|Porloq, nurli. Fotima onamizning laqabi
+Zamira|ضميرة|a|Ko'ngil, qalb, vijdon
+Zarina|زرینه|f|Oltindan, oltindek
+Zaynab|زينب|a|Xushbo'y, chiroyli daraxt nomi. Payg'ambarimiz ﷺ qizlarining ismi
+Zebiniso|زیب‌النساء|f|Ayollar ziynati
+Zebo|زیبا|f|Go'zal, zebo
+Zilola|زلالة|a|Tiniq, zilol suvdek
+Ziyoda|زيادة|a|Ko'p, ortiq, ziyoda
+Zokira|ذاكرة|a|Allohni zikr qiluvchi
+Zubayda|زبيدة|a|Sara, saralangan
+Zuhra|زهرة|a|Zuhra yulduzi (Venera)
+Zulayho|زليخا|a|Yusuf alayhissalom qissasidan mashhur ism
+Zulfiya|زلفیه|f|Go'zal zulfli, jingalak sochli
+Zumrad|زمرد|a|Zumrad, yashil qimmatbaho tosh
+G'uncha|غنچه|f|G'uncha, ochilmagan gul
+Shahlo|شهلا|a|Shahlo ko'zli
+Shahnoza|شهنازه|f|Shohona nozli
+Shahodat|شهادة|a|Guvohlik
+Shahribonu|شهربانو|f|Shahar malikasi
+Shahzoda|شهزاده|f|Shoh farzandi, malika
+Sharofat|شرافة|a|Sharaf, oliyjanoblik
+Shirin|شیرین|f|Shirin, yoqimli
+Shoira|شاعرة|a|She'r bituvchi, shoira
+Shukrona|شكرانه|f|Shukr, minnatdorlik
