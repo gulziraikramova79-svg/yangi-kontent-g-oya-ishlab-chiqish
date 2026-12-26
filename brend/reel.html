@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="uz"><meta charset="utf-8"><link rel="stylesheet" href="brend.css"><style>
+body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#d6c8ae}
+.s,.w{position:absolute;left:0;top:0;width:1080px;height:1920px}.w{transform-origin:0 0}
+#sarl{position:absolute;left:0;right:0;top:0;height:600px;font-size:128px;background:linear-gradient(#d6c8ae 94%,rgba(214,200,174,0))}
+#sarl div{position:absolute;left:80px;right:80px;top:250px}
+.nm{position:absolute;left:0;right:0;text-align:center}
+</style><body>
+<div id="F" class="s" style="background:#d6c8ae"><div id="fw" class="w"><div class="blank" style="position:absolute;left:90px;top:640px;width:900px;height:1500px;padding:80px 70px">
+<div class="al" style="font-size:76px">Anketa</div>
+<div class="katak"><small>Familiyasi</small></div><div class="katak"><small>Ismi</small></div>
+<div class="katak"><small>Otasining ismi</small><em id="yoz">Anvar</em></div><div class="katak"><small>Tug‘ilgan sanasi</small></div><div class="katak"><small>Manzili</small></div></div></div>
+<div id="sarl" class="al"><div id="h1">Bu ismni umr bo‘yi yozamiz</div><div id="h2">Ma’nosini bilasizmi?</div></div></div>
+<div id="M" class="s" style="background:#d6c8ae;overflow:hidden"><div id="mw" class="w"></div></div>
+<script src="brend.js"></script><script>
+const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const P=(t,a,b)=>cl((t-a)/(b-a)),io=x=>x<.5?16*x**5:1-(-2*x+2)**5/2,out=x=>1-(1-x)**4,mix=(a,b,k)=>a+(b-a)*k;
+let h='';ISM.forEach(([l,a,m,c],i)=>{h+=`<div class="gilam" style="left:${i*1180+50}px;top:330px;width:980px;height:1330px">${gilam(c,980,1330,`<div class="ar nm" id="a${i}" style="top:${[105,35,60][i]}px;font-size:${[310,290,285][i]}px;height:560px">${a}</div><div class="nm al" id="l${i}" style="top:620px;font-size:150px">${l}</div><div class="nm" id="m${i}" style="top:795px;font-size:60px;line-height:1.1;padding:0 110px">${m}</div>`,.83)}</div>`});
+h+=`<div style="position:absolute;left:3540px;top:0;width:1080px;height:1920px;overflow:hidden;background:#0c0a09"><img id="ph" src="../kitob/f8.5.jpg" style="position:absolute;width:1080px;height:1920px;transform-origin:62% 60%"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,10,9,.92) 0,rgba(12,10,9,.8) 30%,rgba(12,10,9,0) 48%)"></div><div id="chi" class="al" style="position:absolute;left:80px;right:80px;top:270px;font-size:150px;color:#f5efe4">Otangizning ismi-chi?</div></div>`;
+h+=`<div style="position:absolute;left:3440px;top:1920px;width:1280px;height:2100px;background:#0c0a09"></div><div style="position:absolute;left:3540px;top:1920px;width:1080px;height:1920px;color:#f5efe4">
+<div class="nm" id="k1" style="top:235px;font-size:84px">Kommentda</div><div class="nm al" id="otam" style="top:325px;font-size:330px;color:#c2a05a;line-height:1">${[..."OTAM"].map(c=>`<span style="display:inline-block">${c}</span>`).join('')}</div>
+<div class="nm" id="k2" style="top:680px;font-size:84px;line-height:1.1">deb yozing, kitob bepul</div>
+${["29","04","01"].map((p,i)=>`<img class="bk" src="sahifa-${p}.png" style="position:absolute;left:290px;top:860px;width:500px;border-radius:4px;transform-origin:50% 110%;box-shadow:0 20px 60px rgba(0,0,0,.6)">`).join('')}
+<div class="nm" id="k3" style="top:1555px;font-size:46px;color:#c2a05a">ismli_joynamoz.uz</div></div>`;
+$('mw').innerHTML=h;
+function cam(el,cx,cy,z){el.style.transform=`translate(540px,960px) scale(${z}) translate(${-cx}px,${-cy}px)`}
+function ko(el,k,dy=60){el.style.opacity=cl(k*1.6);el.style.transform=`translateY(${(1-out(k))*dy}px)`}
+window.DUR=17;
+window.seek=t=>{
+ // 1. Anketa: yaqindan boshlanadi, ortga chiqadi, keyin ism ichiga kiradi
+ const f=t<4.75;$('F').style.display=f?'':'none';
+ const wx=290,wy=1360;
+ if(f){const o=io(P(t,.15,1.7)),s=P(t,1.7,4.1),d=P(t,4.05,4.75)**3;
+  let z=mix(1.5,1,o)+s*.12;z*=Math.exp(d*2.6);const k=cl(d*3+s*.12);
+  cam($('fw'),mix(mix(470,540,o),wx,k),mix(mix(1190,960,o),wy,k),z);
+  $('yoz').style.clipPath=`inset(-30% ${100-108*P(t,.1,1.5)}% -30% -10%)`;
+  $('h1').style.opacity=1-P(t,2.3,2.5);$('h1').style.transform=`translateY(${-90*P(t,2.3,2.5)**2}px)`;ko($('h2'),P(t,2.45,2.95),90);
+  $('sarl').style.opacity=1-P(t,4.05,4.25);
+ }
+ const m=$('M');m.style.display=t>4.5?'':'none';m.style.opacity=P(t,4.5,4.72);
+ if(t<=4.5)return;
+ // 2. Bitta uzluksiz kamera: uch joynamoz, usta qo'li, pastga kitob
+ const st=[[4.5,540],[6.5,1720],[8.5,2900],[10.6,4080]];let x=540;
+ for(let i=1;i<4;i++)x=mix(x,st[i][1],io(P(t,st[i][0]-.3,st[i][0]+.35)));
+ let drift=0,z=mix(1.45,1,out(P(t,4.5,5.3)));
+ for(let i=0;i<3;i++){const p=P(t,st[i][0]+.2,st[i+1][0]+.1);if(p>0&&p<1)z*=1+.07*p*(1-P(t,st[i+1][0]-.3,st[i+1][0]+.1))}
+ const y=mix(960,2880,io(P(t,12.6,13.4)));
+ cam($('mw'),x,y+Math.min(0,0),z*(1+.035*P(t,13.4,17)));
+ for(let i=0;i<3;i++){const s=st[i][0]+(i?0:.1),k=P(t,s,s+.85)*118;$('a'+i).style.webkitMaskImage=`linear-gradient(270deg,#000 ${k-18}%,transparent ${k}%)`;ko($('l'+i),P(t,s+.4,s+.85));ko($('m'+i),P(t,s+.6,s+1.05))}
+ $('ph').style.transform=`scale(${1+.16*P(t,10.3,13.2)})`;ko($('chi'),P(t,10.7,11.2),90);
+ ko($('k1'),P(t,12.75,13.1));[...$('otam').children].forEach((c,i)=>{const p=P(t,12.85+i*.1,13.4+i*.1);c.style.opacity=cl(p*3);c.style.transform=`translateY(${-(1-out(p))*320}px) rotate(${(1-out(p))*(i%2?14:-14)}deg)`});
+ ko($('k2'),P(t,13.8,14.3));ko($('k3'),P(t,14.6,15));
+ document.querySelectorAll('.bk').forEach((b,i)=>{const r=out(P(t,12.8,13.6)),fan=out(P(t,14,14.9))+.25*P(t,14.9,17);b.style.transform=`translateY(${(1-r)*900}px) rotate(${[15,-15,0][i]*fan}deg)`});
+};seek(0);
+</script></body></html>

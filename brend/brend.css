@@ -1,0 +1,18 @@
+@font-face{font-family:Al;font-weight:500;src:url(node_modules/@fontsource/alegreya/files/alegreya-latin-500-normal.woff2)}
+@font-face{font-family:As;font-weight:400;src:url(node_modules/@fontsource/alegreya-sans/files/alegreya-sans-latin-400-normal.woff2)}
+@font-face{font-family:As;font-weight:700;src:url(node_modules/@fontsource/alegreya-sans/files/alegreya-sans-latin-700-normal.woff2)}
+@font-face{font-family:Am;src:url(node_modules/@fontsource/amiri/files/amiri-arabic-400-normal.woff2)}
+@font-face{font-family:Cv;src:url(node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2)}
+*{box-sizing:border-box;margin:0;padding:0;font-variant-numeric:lining-nums}
+:root{--bordo:#5a0f1e;--kok:#1f3a5c;--anor:#8d1522;--kul:#4b4c55;--oltin:#c2a05a;--oq:#f5efe4;--qora:#0c0a09}
+body{font-family:As,sans-serif;color:#2a1a1a;background:var(--oq)}
+.al{font-family:Al,serif;font-weight:500;line-height:1.02}
+.gilam{position:absolute;color:var(--oq);border-radius:6px}
+.gilam .mato{position:absolute;inset:0;overflow:hidden;border-radius:6px;box-shadow:0 30px 70px rgba(60,35,20,.35)}
+.gilam .mato i{position:absolute;inset:0;background:url(baxmal.png) 0 0/100% 100%;mix-blend-mode:soft-light}
+.gilam svg{position:absolute;left:0;width:100%;overflow:visible}
+.ar{font-family:Am;direction:rtl;white-space:nowrap;line-height:1.5;text-align:center;text-shadow:0 4px 5px rgba(0,0,0,.35)}
+.blank{background:#fffdf8;box-shadow:0 30px 80px rgba(60,35,20,.25)}
+.katak{border-bottom:3px solid #b9a88a;position:relative;height:150px;margin-top:34px}
+.katak small{font-size:38px;color:#7a6657;display:block}
+.katak em{font:normal 104px/1 Cv;color:#1f3a5c;position:absolute;left:10px;bottom:2px;white-space:nowrap}
