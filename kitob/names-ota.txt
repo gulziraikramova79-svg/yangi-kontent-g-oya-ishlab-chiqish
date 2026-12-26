@@ -1,0 +1,168 @@
+Abbos|عباس|a|Haybatli, arslondek
+Abdulaziz|عبد العزيز|a|Qudratli Allohning bandasi
+Abdulla|عبد الله|a|Allohning bandasi
+Abdumalik|عبد الملك|a|Butun borliq Podshohining bandasi
+Abdurahmon|عبد الرحمن|a|Mehribon Allohning bandasi
+Abdurashid|عبد الرشيد|a|To'g'ri yo'lga boshlovchi Allohning bandasi
+Abdurazzoq|عبد الرزاق|a|Rizq beruvchi Allohning bandasi
+Abdusalom|عبد السلام|a|Tinchlik beruvchi Allohning bandasi
+Abdusamad|عبد الصمد|a|Hech kimga muhtoj bo'lmagan Allohning bandasi
+Abdug'ani|عبد الغني|a|Behojat Allohning bandasi
+Abror|أبرار|a|Yaxshilar, taqvodorlar
+Ahmad|أحمد|a|Eng ko'p maqtalgan. Payg'ambarimizning ﷺ ismlaridan biri
+Akbar|أكبر|a|Eng katta, ulug'
+Akmal|أكمل|a|Eng mukammal, yetuk
+Akram|أكرم|a|Eng saxiy, oliyjanob
+Ali|علي|a|Yuksak, oliy. To'rtinchi xalifaning ismi
+Alisher|علی‌شیر|f|Ali va sher so'zlaridan: arslondek Ali
+Anvar|أنور|a|Eng nurli, yorug'
+Asad|أسد|a|Arslon
+Ashraf|أشرف|a|Eng sharafli
+Avaz|عوض|a|O'rniga berilgan, evaz
+Azamat|عظمة|a|Ulug'vorlik, buyuklik
+Aziz|عزيز|a|Aziz, qadrli
+A'zam|أعظم|a|Eng ulug', buyuk
+Badriddin|بدر الدين|a|Dinning to'lin oyi
+Bahodir|بهادر|f|Botir, qahramon
+Bahrom|بهرام|f|Mirrix sayyorasining forscha nomi
+Baxtiyor|بختیار|f|Baxtli, baxti yor bo'lgan
+Behzod|بهزاد|f|Yaxshi nasldan, asl
+Bobur|بابر|f|Yo'lbars, sher
+Botir|باتیر|t|Botir, mard, qo'rqmas
+Burhon|برهان|a|Dalil, isbot
+Davlat|دولة|a|Davlat, boylik, omad
+Davron|دوران|a|Davr, zamon
+Dilmurod|دل‌مراد|f|Ko'ngil murodi, orzusi
+Dilshod|دلشاد|f|Ko'ngli shod, xursand
+Diyor|ديار|a|Yurt, o'lka
+Eldor|ایلدار|t|El egasi, elga bosh
+Elyor|ایل‌یار|t|Elga yor, xalq do'sti
+Erkin|ایرکین|t|Ozod, erkin
+Farhod|فرهاد|f|«Farhod va Shirin» dostoni qahramonining ismi
+Farrux|فرخ|f|Qutlug', baxtli
+Faxriddin|فخر الدين|a|Dinning faxri
+Fayzulla|فيض الله|a|Allohning fayzi, marhamati
+Fazliddin|فضل الدين|a|Dinning fazli
+Fozil|فاضل|a|Fazilatli, bilimdon
+Habib|حبيب|a|Sevimli, do'st
+Habibulla|حبيب الله|a|Allohning suyukli bandasi
+Hakim|حكيم|a|Hikmatli, dono
+Hamid|حميد|a|Maqtovga loyiq
+Hamza|حمزة|a|Arslon deb izohlanadi. Payg'ambarimiz ﷺ amakilarining ismi
+Hasan|حسن|a|Go'zal, yaxshi. Payg'ambarimiz ﷺ nabiralarining ismi
+Haydar|حيدر|a|Arslon. Hazrati Alining laqabi
+Hikmat|حكمة|a|Hikmat, donolik
+Husayn|حسين|a|Go'zal, ko'rkam. Payg'ambarimiz ﷺ nabiralarining ismi
+Husniddin|حسن الدين|a|Dinning go'zalligi
+Ibrohim|إبراهيم|a|«Xalqlar otasi» deb izohlanadi. Payg'ambar ismi
+Idris|إدريس|a|Idris alayhissalomning ismi
+Ikrom|إكرام|a|Hurmat, ehtirom
+Ilhom|إلهام|a|Ilhom, qalbga solingan ezgu fikr
+Ilyos|إلياس|a|Ilyos alayhissalomning ismi
+Inom|إنعام|a|In'om, sovg'a
+Iskandar|إسكندر|a|Yunoncha ismdan: insonlar himoyachisi
+Islom|إسلام|a|Allohga bo'ysunish, tinchlik
+Ismoil|إسماعيل|a|«Alloh eshitadi» deb izohlanadi. Payg'ambar ismi
+Izzat|عزة|a|Izzat, hurmat, qadr
+Jahongir|جهانگیر|f|Jahonni egallovchi
+Jalol|جلال|a|Ulug'lik, buyuklik
+Jaloliddin|جلال الدين|a|Dinning ulug'vorligi
+Jamol|جمال|a|Go'zallik, husn
+Jamshid|جمشید|f|«Shohnoma»dagi afsonaviy shohning ismi
+Jasur|جسور|a|Jasur, dovyurak
+Javohir|جواهر|a|Qimmatbaho toshlar, gavharlar
+Jo'ra|جوره|f|Do'st, o'rtoq
+Kamol|كمال|a|Yetuklik, mukammallik
+Kamoliddin|كمال الدين|a|Dinning kamoli
+Karim|كريم|a|Saxiy, oliyjanob
+Komil|كامل|a|Mukammal, barkamol
+Kozim|كاظم|a|G'azabini yutuvchi, vazmin
+Laziz|لذيذ|a|Yoqimli, totli
+Lutfulla|لطف الله|a|Allohning lutfi, marhamati
+Mahmud|محمود|a|Maqtalgan, maqtovga loyiq
+Mansur|منصور|a|G'olib, yordam berilgan
+Ma'ruf|معروف|a|Mashhur, tanilgan
+Mirza|میرزا|f|Amir farzandi; kotib, savodli kishi
+Muhammad|محمد|a|Ko'p maqtalgan. Payg'ambarimizning ﷺ ismlari
+Muhiddin|محيي الدين|a|Dinni tiriltiruvchi
+Murod|مراد|a|Murod, maqsad, orzu
+Muso|موسى|a|Muso alayhissalomning ismi
+Mustafo|مصطفى|a|Tanlangan. Payg'ambarimizning ﷺ sifatlaridan
+Muxtor|مختار|a|Tanlangan, ixtiyorli
+Muzaffar|مظفر|a|Zafar quchgan, g'olib
+Mu'min|مؤمن|a|Iymonli
+Najmiddin|نجم الدين|a|Dinning yulduzi
+Nasriddin|نصر الدين|a|Dinning yordamchisi, g'alabasi
+Ne'mat|نعمة|a|Ne'mat, ehson
+Nizom|نظام|a|Tartib, qoida
+Nodir|نادر|a|Noyob, kam uchraydigan
+Nosir|ناصر|a|Yordam beruvchi
+Nuriddin|نور الدين|a|Dinning nuri
+Obid|عابد|a|Ibodat qiluvchi
+Odil|عادل|a|Adolatli
+Olim|عالم|a|Bilimdon, olim
+Omon|أمان|a|Omonlik, tinchlik
+Orif|عارف|a|Biluvchi, ma'rifatli
+Otabek|أتابك|t|Ota va bek so'zlaridan; shahzodalar murabbiyi
+Oybek|آی‌بیک|t|Oy va bek so'zlaridan
+Ozod|آزاد|f|Ozod, erkin
+Po'lat|پولاد|f|Po'lat, metin
+Qahramon|قهرمان|f|Qahramon, botir
+Qobil|قابل|a|Qobiliyatli, loyiq
+Qodir|قادر|a|Qudratli, qodir
+Qudrat|قدرة|a|Kuch, qudrat
+Rahim|رحيم|a|Mehribon, rahmdil
+Rahmatulla|رحمة الله|a|Allohning rahmati
+Ramazon|رمضان|a|Ro'za oyining nomi
+Rashid|رشيد|a|To'g'ri yo'ldagi, oqil
+Rasul|رسول|a|Elchi
+Ravshan|روشن|f|Yorug', nurli
+Rustam|رستم|f|«Shohnoma»dagi pahlavonning ismi
+Said|سعيد|a|Baxtli
+Salim|سليم|a|Sog'-omon, benuqson
+Salohiddin|صلاح الدين|a|Dinning ezguligi
+Sardor|سردار|f|Boshliq, sarkarda
+Sarvar|سرور|f|Yo'lboshchi, peshvo
+Sobir|صابر|a|Sabrli
+Sodiq|صادق|a|Rostgo'y, sodiq
+Solih|صالح|a|Yaxshi amalli. Solih alayhissalomning ismi
+Sulaymon|سليمان|a|Sulaymon alayhissalomning ismi
+Sulton|سلطان|a|Hukmdor, sulton
+Sunnat|سنة|a|Yo'l, odat; Payg'ambarimiz ﷺ tutgan yo'l
+Temur|تیمور|t|Temir, temirdek mustahkam
+Tohir|طاهر|a|Pok, toza
+Tursun|تورسون|t|«Yashasin, umri uzoq bo'lsin» degan tilak
+Ubaydulla|عبيد الله|a|Allohning kichik bandasi
+Ulug'bek|الغ‌بیگ|t|Ulug' va bek so'zlaridan: buyuk bek
+Umar|عمر|a|Umr so'zi bilan bog'lanadi. Ikkinchi xalifaning ismi
+Umid|امید|f|Umid, ishonch
+Usmon|عثمان|a|Uchinchi xalifaning ismi
+Vali|ولي|a|Do'st, Allohga yaqin kishi
+Vohid|واحد|a|Yagona, bitta
+Xalil|خليل|a|Yaqin do'st
+Xayrulla|خير الله|a|Allohning yaxshiligi
+Xolid|خالد|a|Mangu, boqiy
+Xurshid|خورشید|f|Quyosh
+Yahyo|يحيى|a|«Yashaydi» deb izohlanadi. Payg'ambar ismi
+Yoqub|يعقوب|a|Yoqub alayhissalomning ismi
+Yo'ldosh|یولداش|t|Hamroh, yo'l sherigi
+Yunus|يونس|a|Yunus alayhissalomning ismi
+Yusuf|يوسف|a|Yusuf alayhissalomning ismi
+Zafar|ظفر|a|G'alaba, zafar
+Ziyovuddin|ضياء الدين|a|Dinning ziyosi, nuri
+Zohid|زاهد|a|Dunyoga berilmagan, taqvodor
+Zokir|ذاكر|a|Allohni zikr qiluvchi
+Zubayr|زبير|a|Payg'ambarimiz ﷺ sahobalaridan birining ismi
+O'ktam|اوکتم|t|Mag'rur, ulug'vor
+O'tkir|اوتکیر|t|O'tkir, ziyrak
+G'ani|غني|a|Boy, behojat
+G'ayrat|غيرة|a|G'ayrat, shijoat
+G'olib|غالب|a|Yutuvchi, g'olib
+G'ulom|غلام|a|O'g'lon, yigit; xizmatdagi kishi
+Shamsiddin|شمس الدين|a|Dinning quyoshi
+Sharif|شريف|a|Sharafli, oliyjanob
+Shavkat|شوكة|a|Qudrat, ulug'vorlik
+Sherzod|شیرزاد|f|Sherdan tug'ilgan, sherdek
+Shokir|شاكر|a|Shukr qiluvchi
+Shuhrat|شهرة|a|Shuhrat, dong
+Shukrulla|شكر الله|a|Allohga shukr

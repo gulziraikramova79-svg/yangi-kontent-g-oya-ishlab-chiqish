@@ -26,13 +26,34 @@
 > Onangizning ismi bormi? Bo'lmasa, izohga yozing.
 > Bugun unga ismining ma'nosini aytib, xursand qiling 🤍
 
+## Ikkinchi lid magnit posti («Otamning ismi» PDF bilan)
+
+> **Otangizning ismini kim qo'ygan?**
+>
+> Bu ismni umr bo'yi yozamiz, ma'nosini esa kam so'raymiz.
+>
+> Anvar (أنور): eng nurli
+> Karim (كريم): saxiy, oliyjanob
+> Rustam (رستم): «Shohnoma»dagi pahlavonning ismi
+> Tursun (تورسون): «umri uzoq bo'lsin» degan tilak
+> Sobir (صابر): sabrli
+> Murod (مراد): maqsad, orzu
+>
+> Kitobda 168 ta ism va otangizga 7 ta savol bor.
+> Otangizning ismi topilmadimi? Izohga yozing, qo'shamiz 🤍
+
+## Ertasi kungi post
+
+> Kecha otangizdan ismini kim qo'yganini so'radingizmi?
+> Nima dedi? Izohda yozib qoldiring 🤍
+
 ## 7 kunlik reja
 
 | Kun | Post |
 |---|---|
 | 1 | Onalar ismi: ma'nosi va arabchasi |
 | 2 | Ota-ona haqqiga duo (Isro surasi, 24-oyat), o'qilishi va ma'nosi bilan |
-| 3 | Otalar ismi: ma'nosi va arabchasi |
+| 3 | Otalar ismi: ma'nosi va arabchasi («Otamning ismi» kitobi bilan) |
 | 4 | «Onang, onang, onang, keyin otang» hadisi (Buxoriy, Muslim) |
 | 5 | Onaga bugun aytish mumkin bo'lgan 10 ta gap |
 | 6 | Joynamozni qanday yuvish va saqlash |
