@@ -1,0 +1,1 @@
+# yangi-kontent-g-oya-ishlab-chiqish
