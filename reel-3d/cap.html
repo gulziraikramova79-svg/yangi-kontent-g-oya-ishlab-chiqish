@@ -1,0 +1,31 @@
+<!DOCTYPE html><meta charset=utf-8><style>
+@font-face{font-family:Al;src:url(nm/@fontsource/alegreya/files/alegreya-latin-500-normal.woff2)}
+@font-face{font-family:As;src:url(nm/@fontsource/alegreya-sans/files/alegreya-sans-latin-700-normal.woff2)}
+*{margin:0}body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#000}
+#v{position:absolute;width:1080px;height:1920px}#g{position:absolute;inset:0}
+.c{position:absolute;left:70px;right:70px;text-align:center;color:#fff;font-family:Al;line-height:1.08;text-shadow:0 3px 14px rgba(0,0,0,.6),0 0 46px rgba(0,0,0,.45)}
+.c span{display:inline-block;margin:0 .13em}
+.b{left:0;right:0;text-shadow:none}.b span{background:#480a18;margin:0;padding:.1em .16em .16em}</style><img id=v><div id=g></div><div id=r></div><script>
+// [boshi, oxiri, y, o'lcham, [[so'z, vaqt]...], rang]
+const G='#f0cd84',C=[
+[-1,2.35,300,128,[['Otangizning',-1],['ismi',-1],['nimani',-1],['anglatadi?',-1]]],
+[2.44,3.8,1390,92,[['Ko‘pchilik',2.44],['bilmaydi',2.92]]],
+[3.86,6.6,1390,92,[['Bu',4.42],['ismni',4.62],['umr',5.1],['bo‘yi',5.55],['yozamiz',5.85]]],
+[6.62,9.5,1470,88,[['Daftarda,',6.72],['diplomda,',7.62],['pasportda',8.54]]],
+[9.66,11.95,1190,150,[['Ibrohim',9.68]]],[10.6,11.95,1375,84,[['xalqlar',10.68],['otasi',11.16]],G],
+[12.06,13.95,1330,150,[['Anvar',12.08]]],[12.95,13.95,1510,84,[['eng',13.02],['nurli',13.22]],G],
+[14.08,17,1190,150,[['Tursun',14.1]]],[14.8,17,1375,84,[['umri',14.84],['uzoq',15.18],['bo‘lsin',15.6]],G],
+[17.06,18.58,820,128,[['Sizning',17.08],['otangizniki-chi?',17.36]]],
+[18.64,20.72,250,88,[['Bugun',18.66],['undan',18.94],['so‘rang:',20.08]]],
+[20.74,22.95,250,100,[['Ota,',20.76],['ismingizni',21.45],['kim',22.02],['qo‘ygan?',22.18]],G],
+[23.1,24.34,250,96,[['Shoshmay',23.16],['eshiting',23.8]]],
+[24.44,26.3,250,100,[['Kommentda',24.46]]],[25.5,26.3,1130,100,[['deb',25.56],['yozing',25.72]]],
+[26.4,28.35,225,88,[['168',26.76],['ta',27.1],['ism',27.28]]],[28.38,30.7,225,80,[['ma’nosi',28.42],['va',28.96],['arabcha',29.14],['yozilishi',29.48]]],
+[30.72,40,190,84,[['Kommentda',30.74],['OTAM',30.9],['deb',31.1],['yozing,',31.2],['PDF',31.4],['kitob',31.5],['bepul',31.6]]]];
+r.innerHTML=C.map(c=>`<div class=c style="top:${c[2]}px;font-size:${c[3]}px;color:${c[5]||'#fff'}">${c[4].map(w=>`<span>${w[0]}</span>`).join('')}</div>`).join('');
+const E=[...document.querySelectorAll('.c')],cl=x=>Math.min(1,Math.max(0,x));
+window.go=async(t,src)=>{ if(src){v.src=src;await v.decode()}
+ let sh=0;C.forEach((c,i)=>{const on=t>=c[0]&&t<c[1];E[i].style.display=on?'':'none';if(!on)return;if(c[2]>1000)sh=1;const bx=(t>2.4&&t<9.56)||(t>18.6&&t<24.36);E[i].className=bx?'c b':'c';const o=cl((c[1]-t)/.12);
+ [...E[i].children].forEach((s,j)=>{const k=cl((t-c[4][j][1]+.04)/.26),e=1-(1-k)**3;s.style.opacity=k*o;s.style.transform=`translateY(${(1-e)*34}px)`})});
+ g.style.background=`linear-gradient(180deg,rgba(0,0,0,.38),rgba(0,0,0,0) 32%),linear-gradient(0deg,rgba(0,0,0,.28),rgba(0,0,0,0) 38%,rgba(0,0,0,0) 56%)`};
+</script>

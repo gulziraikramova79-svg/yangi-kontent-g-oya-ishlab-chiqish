@@ -7,6 +7,7 @@
 - `reels/otam.md`: «OTAM» Reelsi ssenariysi, kadrlar va Direct javoblari
 - `brend/karusel-otam/`: «OTAM» karuseli, 7 ta tayyor rasm (1080x1350)
 - `brend/reel.html`: «OTAM» Reelsi animatsiyasi, 17 soniya (tayyor mp4 repozitoriyga qo'yilmaydi)
+- `reel-3d/`: «OTAM» 3D Reelsi sahnalari (tayyor mp4 va azvuchka bu yerda yo'q)
 - `reels/onam.md`: «ONAM» Reelsi ssenariysi, vaqtlari va kadrlar ro'yxati
 - `telegram/postlar.md`: kanal uchun postlar va 7 kunlik reja
 

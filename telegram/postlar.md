@@ -42,6 +42,20 @@
 > Kitobda 168 ta ism va otangizga 7 ta savol bor.
 > Otangizning ismi topilmadimi? Izohga yozing, qo'shamiz 🤍
 
+## «Otamning ismi» posti, qisqa variant
+
+> 🤍 **Otangizning ismi nimani anglatadi?**
+>
+> **Ibrohim**: xalqlar otasi
+> **Anvar**: eng nurli
+> **Tursun**: umri uzoq bo'lsin
+>
+> 📖 168 ta erkak ismi, ma'nosi va arabchasi shu kitobda. Bepul 👇
+>
+> Otangizning ismini izohda yozing 🤲
+>
+> Ismli joynamoz: @joynamozadmin
+
 ## Ertasi kungi post
 
 > Kecha otangizdan ismini kim qo'yganini so'radingizmi?
