@@ -23,7 +23,18 @@ t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1196190719548327');
-fbq('track', 'PageView');
+window.__fbe = function (name, data) {
+  var id = name + '.' + Date.now() + '.' + Math.random().toString(36).slice(2, 8);
+  fbq('track', name, data || {}, { eventID: id });
+  try {
+    var q = new URLSearchParams(location.search), phEl = document.getElementById('ph');
+    var b = JSON.stringify({ event_name: name, event_id: id, url: location.href, custom_data: data || {},
+      fbclid: q.get('fbclid') || undefined, ph: phEl && phEl.value ? phEl.value : undefined });
+    if (navigator.sendBeacon) navigator.sendBeacon('/e', new Blob([b], { type: 'application/json' }));
+    else fetch('/e', { method: 'POST', body: b, keepalive: true });
+  } catch (e) {}
+};
+window.__fbe('PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1196190719548327&ev=PageView&noscript=1"
@@ -397,12 +408,12 @@ footer a{color:var(--c);font-weight:700}
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 <script>
 {
-  const fb = (...a) => { try { window.fbq && window.fbq(...a); } catch (e) {} };
+  const fb = (n, d) => { try { window.__fbe && window.__fbe(n, d); } catch (e) {} };
   // ViewContent: buyurtma bo'limi ko'ringanda, bir marta
   const ord = document.getElementById('buyurtma');
   if (ord && 'IntersectionObserver' in window) {
     const vc = new IntersectionObserver(es => {
-      if (es.some(x => x.isIntersecting)) { fb('track', 'ViewContent', { content_name: '14-yanvar toplam' }); vc.disconnect(); }
+      if (es.some(x => x.isIntersecting)) { fb('ViewContent', { content_name: '14-yanvar toplam' }); vc.disconnect(); }
     }, { threshold: 0.3 });
     vc.observe(ord);
   }
@@ -413,9 +424,9 @@ footer a{color:var(--c);font-weight:700}
     const a = e.target.closest('a[href]'); if (!a) return;
     const h = a.getAttribute('href');
     if (h.includes('t.me/ismlijoynamozbot')) {
-      if (!leadSent) { leadSent = true; fb('track', 'Lead', { content_name: a.id === 'send' ? 'forma' : 'bot tugmasi' }); }
+      if (!leadSent) { leadSent = true; fb('Lead', { content_name: a.id === 'send' ? 'forma' : 'bot tugmasi' }); }
     } else if (h.includes('t.me/joynamozadmin') || h.startsWith('tel:')) {
-      fb('track', 'Contact');
+      fb('Contact');
     }
   });
 }
