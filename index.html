@@ -12,6 +12,23 @@
 <meta property="og:image" content="https://ismlijoynamoz.targetmax.workers.dev/img/og.jpg">
 <meta property="og:url" content="https://ismlijoynamoz.targetmax.workers.dev/">
 <link rel="icon" href="img/logo.png">
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1196190719548327');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1196190719548327&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Amiri:wght@700&display=swap" rel="stylesheet">
@@ -378,5 +395,30 @@ footer a{color:var(--c);font-weight:700}
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+<script>
+{
+  const fb = (...a) => { try { window.fbq && window.fbq(...a); } catch (e) {} };
+  // ViewContent: buyurtma bo'limi ko'ringanda, bir marta
+  const ord = document.getElementById('buyurtma');
+  if (ord && 'IntersectionObserver' in window) {
+    const vc = new IntersectionObserver(es => {
+      if (es.some(x => x.isIntersecting)) { fb('track', 'ViewContent', { content_name: '14-yanvar toplam' }); vc.disconnect(); }
+    }, { threshold: 0.3 });
+    vc.observe(ord);
+  }
+  // Lead: botga olib boradigan tugma bosilganda (bir sahifada bir marta); Contact: admin yoki telefon
+  let leadSent = false;
+  document.addEventListener('click', e => {
+    if (e.defaultPrevented) return;
+    const a = e.target.closest('a[href]'); if (!a) return;
+    const h = a.getAttribute('href');
+    if (h.includes('t.me/ismlijoynamozbot')) {
+      if (!leadSent) { leadSent = true; fb('track', 'Lead', { content_name: a.id === 'send' ? 'forma' : 'bot tugmasi' }); }
+    } else if (h.includes('t.me/joynamozadmin') || h.startsWith('tel:')) {
+      fb('track', 'Contact');
+    }
+  });
+}
+</script>
 </body>
 </html>
