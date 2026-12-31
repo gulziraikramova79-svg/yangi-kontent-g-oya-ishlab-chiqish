@@ -433,7 +433,7 @@ def build():
     fac = math_node(nt, 'POWER', math_node(nt, 'SUBTRACT', 1.0, lw_.outputs['Facing'], (-400, 0)), 2.2, (-250, 0))
     tcb = nn(nt, 'ShaderNodeTexCoord', (-600, -250)); sepb = nn(nt, 'ShaderNodeSeparateXYZ', (-400, -250)); lk(nt, tcb.outputs['Generated'], sepb.inputs[0])
     along = math_node(nt, 'POWER', sepb.outputs[2], 0.7, (-100, -250))
-    strength = math_node(nt, 'MULTIPLY', math_node(nt, 'MULTIPLY', fac, along, (-50, 0)), 0.9, (100, 0))
+    strength = math_node(nt, 'MULTIPLY', math_node(nt, 'MULTIPLY', fac, along, (-50, 0)), 0.14, (100, 0))
     emb = nn(nt, 'ShaderNodeEmission', (250, 0)); emb.inputs['Color'].default_value = srgb('#ffdcA0'.lower())
     lk(nt, strength, emb.inputs['Strength'])
     tr = nn(nt, 'ShaderNodeBsdfTransparent', (250, -150)); addn = nn(nt, 'ShaderNodeAddShader', (450, 0))
@@ -733,6 +733,6 @@ if __name__ == '__main__' and '--' in sys.argv:
         for it in args[1:]:
             parts = it.split(':'); k, t = parts[0], parts[1]
             q = [int(x) for x in parts[2:]] if len(parts) > 2 else [12, 1, 1, 0]
-            quality(q[0], q[1], q[2], q[3] if len(q) > 3 else 0)
+            quality(q[0], q[1], q[2], q[3] if len(q) > 3 else 0, q[4] if len(q) > 4 else 100)
             dt = test_frame(int(k), float(t), os.path.join(outd, f'n{k}_{t}_' + '_'.join(map(str, q)) + '.jpg'))
             print(f'IJ_TEST {it} {dt:.2f}s', flush=True)
