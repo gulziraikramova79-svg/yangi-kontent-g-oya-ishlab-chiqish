@@ -1,5 +1,7 @@
 # Ismli joynamoz: kontent
 
+CPA tarmoq tizimi alohida: [`cpa/`](cpa/README.md).
+
 - `kitob/uning-ismi.pdf`: «Uning ismi» kitobi, 175 ta ayol ismi, ma'nosi va arab yozuvi (lid magnit)
 - `kitob/names.txt`: ismlar ro'yxati. Har qator: ism | arab yozuvi | tili (a arabcha, f forscha, t turkiy) | ma'nosi
 - `reels/onam.md`: «ONAM» Reelsi ssenariysi, vaqtlari va kadrlar ro'yxati
