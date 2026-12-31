@@ -359,7 +359,7 @@ def build():
     bg = nn(nt, 'ShaderNodeBackground', (0, 0)); bg.inputs['Color'].default_value = srgb('#e6dac6'); bg.inputs['Strength'].default_value = 1.1
     vol = nn(nt, 'ShaderNodeVolumePrincipled', (0, -200)); vol.inputs['Density'].default_value = 0.02; vol.inputs['Anisotropy'].default_value = 0.55
     vol.inputs['Color'].default_value = srgb('#fff1dc')
-    out = nn(nt, 'ShaderNodeOutputWorld', (300, 0)); lk(nt, bg.outputs[0], out.inputs['Surface']); lk(nt, vol.outputs[0], out.inputs['Volume'])
+    out = nn(nt, 'ShaderNodeOutputWorld', (300, 0)); lk(nt, bg.outputs[0], out.inputs['Surface'])
     S['world_bg'] = bg; S['world_vol'] = vol
 
     # materials
@@ -381,7 +381,7 @@ def build():
     back = simple_mat('VelvetBack', '#2c3d35', 0.85, 0, 1.0, '#5f8f7b')
     m, nt = new_mat('Sky'); em = nn(nt, 'ShaderNodeEmission', (0, 0)); em.inputs['Color'].default_value = srgb('#fff2dc'); em.inputs['Strength'].default_value = 3.5
     o = nn(nt, 'ShaderNodeOutputMaterial', (250, 0)); lk(nt, em.outputs[0], o.inputs['Surface']); sky_m = m
-    m, nt = new_mat('Dust'); em = nn(nt, 'ShaderNodeEmission', (0, 0)); em.inputs['Color'].default_value = srgb('#ffe9c4'); em.inputs['Strength'].default_value = 3.0
+    m, nt = new_mat('Dust'); em = nn(nt, 'ShaderNodeEmission', (0, 0)); em.inputs['Color'].default_value = srgb('#ffe9c4'); em.inputs['Strength'].default_value = 1.2
     o = nn(nt, 'ShaderNodeOutputMaterial', (250, 0)); lk(nt, em.outputs[0], o.inputs['Surface']); dust_m = m
     velvet = velvet_material()
 
@@ -425,6 +425,32 @@ def build():
         ld.volume_factor = 1.0; lf.volume_factor = 0.0
     except Exception: pass
 
+    # soft light shafts from the window (additive, cheap)
+    m, nt = new_mat('Beam')
+    try: m.surface_render_method = 'BLENDED'
+    except Exception: pass
+    lw_ = nn(nt, 'ShaderNodeLayerWeight', (-600, 0)); lw_.inputs['Blend'].default_value = 0.5
+    fac = math_node(nt, 'POWER', math_node(nt, 'SUBTRACT', 1.0, lw_.outputs['Facing'], (-400, 0)), 2.2, (-250, 0))
+    tcb = nn(nt, 'ShaderNodeTexCoord', (-600, -250)); sepb = nn(nt, 'ShaderNodeSeparateXYZ', (-400, -250)); lk(nt, tcb.outputs['Generated'], sepb.inputs[0])
+    along = math_node(nt, 'POWER', sepb.outputs[2], 0.7, (-100, -250))
+    strength = math_node(nt, 'MULTIPLY', math_node(nt, 'MULTIPLY', fac, along, (-50, 0)), 0.9, (100, 0))
+    emb = nn(nt, 'ShaderNodeEmission', (250, 0)); emb.inputs['Color'].default_value = srgb('#ffdcA0'.lower())
+    lk(nt, strength, emb.inputs['Strength'])
+    tr = nn(nt, 'ShaderNodeBsdfTransparent', (250, -150)); addn = nn(nt, 'ShaderNodeAddShader', (450, 0))
+    lk(nt, tr.outputs[0], addn.inputs[0]); lk(nt, emb.outputs[0], addn.inputs[1])
+    ob_ = nn(nt, 'ShaderNodeOutputMaterial', (650, 0)); lk(nt, addn.outputs[0], ob_.inputs['Surface'])
+    beam_m = m
+    WIN_C0 = B((-1.55, 1.45, 0.0)); BT0 = B((0.05, 0.0, -0.05))
+    for bi, off in enumerate(((0, 0, -0.2), (0, 0.05, 0.22), (0, -0.1, 0.0))):
+        st_ = WIN_C0 + B(off); dv = BT0 - WIN_C0; Lb = dv.length
+        bmb = bmesh.new()
+        bmesh.ops.create_cone(bmb, cap_ends=False, segments=32, radius1=0.42 + 0.06 * bi, radius2=0.20 + 0.04 * bi, depth=Lb, matrix=Matrix.Translation((0, 0, Lb / 2)))
+        beam = mesh_from_bm(f'Beam{bi}', bmb, beam_m, smooth=True)
+        beam.location = BT0 + B(off)
+        beam.rotation_euler = (st_ - beam.location).normalized().to_track_quat('Z', 'Y').to_euler()
+        for attr in ('visible_shadow',):
+            try: setattr(beam, attr, False)
+            except Exception: pass
     # dust motes in the beam
     rng = np.random.default_rng(7)
     ND = 260
@@ -527,7 +553,8 @@ def quality(samples=12, rt=True, vol=True, mb=False, pct=100):
     vn = S['world_vol']; w = sc.world
     out = [n for n in w.node_tree.nodes if n.type == 'OUTPUT_WORLD'][0]
     for l in list(out.inputs['Volume'].links): w.node_tree.links.remove(l)
-    if vol: w.node_tree.links.new(vn.outputs[0], out.inputs['Volume'])
+    for o in bpy.data.objects:
+        if o.name.startswith('Beam'): o.hide_render = not vol
 
 
 def set_name(k):
@@ -623,7 +650,7 @@ def set_cam(pos, look, fp, ap):
 
 def on_frame(scene, depsgraph=None):
     if 'k' not in S: return
-    t = (scene.frame_current + scene.frame_subframe - scene.frame_start) / FPS
+    t = (scene.frame_current + scene.frame_subframe - 1) / FPS
     apply_state(S['k'], max(0.0, t))
 
 
@@ -683,6 +710,24 @@ if __name__ == '__main__' and '--' in sys.argv:
         ks = [int(x) for x in args[1].split(',')]
         pct = int(args[2]) if len(args) > 2 else 100
         render_names(ks, pct)
+    elif args and args[0] == 'bench':
+        k, f0, f1 = int(args[1]), int(args[2]), int(args[3])
+        q = [int(x) for x in args[4].split(',')] if len(args) > 4 else [12, 1, 1, 0]
+        set_name(k); quality(q[0], q[1], q[2], q[3] if len(q) > 3 else 0, q[4] if len(q) > 4 else 100)
+        sc = bpy.context.scene; sc.frame_start = f0; sc.frame_end = f1
+        S['k'] = k
+        outd = os.path.join(ROOT, 'bench'); os.makedirs(outd, exist_ok=True)
+        try: sc.render.image_settings.media_type = 'IMAGE'
+        except Exception: pass
+        sc.render.image_settings.file_format = 'JPEG'; sc.render.image_settings.quality = 90
+        sc.render.filepath = os.path.join(outd, f'n{k}_')
+        tb = [time.time()]
+        def post(scene, *a):
+            tb.append(time.time()); print(f'IJ_FRAME {scene.frame_current} {tb[-1] - tb[-2]:.2f}s', flush=True)
+        bpy.app.handlers.render_post.append(post)
+        # make sure the handler offsets frames from the clip start (frame 1)
+        sc.frame_start = f0
+        bpy.ops.render.render(animation=True)
     elif args and args[0] == 'test':
         outd = os.path.join(ROOT, 'test'); os.makedirs(outd, exist_ok=True)
         for it in args[1:]:
