@@ -1,0 +1,910 @@
+[
+ {
+  "lat": "Abdulloh",
+  "ar": "عبدالله",
+  "mean": "Allohning bandasi",
+  "clip": [
+   -0.24,
+   14.2
+  ],
+  "dur": 15.57,
+  "runs": [
+   [
+    0.3,
+    2.24
+   ],
+   [
+    2.84,
+    3.48
+   ],
+   [
+    3.84,
+    5.42
+   ],
+   [
+    5.98,
+    8.94
+   ],
+   [
+    9.2,
+    10.62
+   ],
+   [
+    11.1,
+    12.76
+   ],
+   [
+    13.1,
+    14.32
+   ]
+  ],
+  "groups": [
+   [
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    3
+   ],
+   [
+    4
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "texts": [
+   "Dadangizning ismi Abdullohmi?",
+   "Abdulloh —",
+   "«Allohning bandasi» degani.",
+   "Shu ismni joynamozga zar ip bilan qo'lda yozib,",
+   "sovg'a paketida yetkazamiz.",
+   "Dadangiz ismini izohga yozing —",
+   "ma'nosini aytib beramiz."
+  ],
+  "words": [
+   {
+    "w": "Dadangizning",
+    "t": 0.3
+   },
+   {
+    "w": "ismi",
+    "t": 1.076
+   },
+   {
+    "w": "Abdullohmi?",
+    "t": 1.464
+   },
+   {
+    "w": "Abdulloh",
+    "t": 2.84
+   },
+   {
+    "w": "—",
+    "t": 3.32
+   },
+   {
+    "w": "«Allohning",
+    "t": 3.84
+   },
+   {
+    "w": "bandasi»",
+    "t": 4.367
+   },
+   {
+    "w": "degani.",
+    "t": 4.893
+   },
+   {
+    "w": "Shu",
+    "t": 5.98
+   },
+   {
+    "w": "ismni",
+    "t": 6.177
+   },
+   {
+    "w": "joynamozga",
+    "t": 6.572
+   },
+   {
+    "w": "zar",
+    "t": 7.361
+   },
+   {
+    "w": "ip",
+    "t": 7.559
+   },
+   {
+    "w": "bilan",
+    "t": 7.756
+   },
+   {
+    "w": "qo'lda",
+    "t": 8.151
+   },
+   {
+    "w": "yozib,",
+    "t": 8.545
+   },
+   {
+    "w": "sovg'a",
+    "t": 9.2
+   },
+   {
+    "w": "paketida",
+    "t": 9.484
+   },
+   {
+    "w": "yetkazamiz.",
+    "t": 10.052
+   },
+   {
+    "w": "Dadangiz",
+    "t": 11.1
+   },
+   {
+    "w": "ismini",
+    "t": 11.515
+   },
+   {
+    "w": "izohga",
+    "t": 11.93
+   },
+   {
+    "w": "yozing",
+    "t": 12.345
+   },
+   {
+    "w": "—",
+    "t": 12.622
+   },
+   {
+    "w": "ma'nosini",
+    "t": 13.1
+   },
+   {
+    "w": "aytib",
+    "t": 13.642
+   },
+   {
+    "w": "beramiz.",
+    "t": 13.913
+   }
+  ]
+ },
+ {
+  "lat": "Muhammad",
+  "ar": "محمد",
+  "mean": "maqtalgan, olqishlangan",
+  "clip": [
+   14.72,
+   29.84
+  ],
+  "dur": 16.25,
+  "runs": [
+   [
+    0.3,
+    2.28
+   ],
+   [
+    2.86,
+    3.5
+   ],
+   [
+    3.83,
+    4.68
+   ],
+   [
+    4.96,
+    6.18
+   ],
+   [
+    6.56,
+    9.66
+   ],
+   [
+    9.9,
+    11.3
+   ],
+   [
+    11.82,
+    13.48
+   ],
+   [
+    13.8,
+    15.0
+   ]
+  ],
+  "groups": [
+   [
+    0
+   ],
+   [
+    1,
+    2,
+    3
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    6,
+    7
+   ]
+  ],
+  "texts": [
+   "Dadangizning ismi Muhammadmi?",
+   "Muhammad —",
+   "«maqtalgan,",
+   "olqishlangan» degani.",
+   "Shu ismni joynamozga zar ip bilan qo'lda yozib,",
+   "sovg'a paketida yetkazamiz.",
+   "Dadangiz ismini izohga yozing —",
+   "ma'nosini aytib beramiz."
+  ],
+  "words": [
+   {
+    "w": "Dadangizning",
+    "t": 0.3
+   },
+   {
+    "w": "ismi",
+    "t": 1.092
+   },
+   {
+    "w": "Muhammadmi?",
+    "t": 1.488
+   },
+   {
+    "w": "Muhammad",
+    "t": 2.86
+   },
+   {
+    "w": "—",
+    "t": 3.34
+   },
+   {
+    "w": "«maqtalgan,",
+    "t": 3.83
+   },
+   {
+    "w": "olqishlangan»",
+    "t": 4.96
+   },
+   {
+    "w": "degani.",
+    "t": 5.657
+   },
+   {
+    "w": "Shu",
+    "t": 6.56
+   },
+   {
+    "w": "ismni",
+    "t": 6.767
+   },
+   {
+    "w": "joynamozga",
+    "t": 7.18
+   },
+   {
+    "w": "zar",
+    "t": 8.007
+   },
+   {
+    "w": "ip",
+    "t": 8.213
+   },
+   {
+    "w": "bilan",
+    "t": 8.42
+   },
+   {
+    "w": "qo'lda",
+    "t": 8.833
+   },
+   {
+    "w": "yozib,",
+    "t": 9.247
+   },
+   {
+    "w": "sovg'a",
+    "t": 9.9
+   },
+   {
+    "w": "paketida",
+    "t": 10.18
+   },
+   {
+    "w": "yetkazamiz.",
+    "t": 10.74
+   },
+   {
+    "w": "Dadangiz",
+    "t": 11.82
+   },
+   {
+    "w": "ismini",
+    "t": 12.235
+   },
+   {
+    "w": "izohga",
+    "t": 12.65
+   },
+   {
+    "w": "yozing",
+    "t": 13.065
+   },
+   {
+    "w": "—",
+    "t": 13.342
+   },
+   {
+    "w": "ma'nosini",
+    "t": 13.8
+   },
+   {
+    "w": "aytib",
+    "t": 14.333
+   },
+   {
+    "w": "beramiz.",
+    "t": 14.6
+   }
+  ]
+ },
+ {
+  "lat": "Umar",
+  "ar": "عمر",
+  "mean": "uzoq umr ko'ruvchi",
+  "clip": [
+   30.34,
+   44.48
+  ],
+  "dur": 15.27,
+  "runs": [
+   [
+    0.3,
+    2.08
+   ],
+   [
+    2.7,
+    3.14
+   ],
+   [
+    3.5,
+    5.18
+   ],
+   [
+    5.58,
+    8.67
+   ],
+   [
+    8.92,
+    10.32
+   ],
+   [
+    10.82,
+    12.48
+   ],
+   [
+    12.82,
+    14.02
+   ]
+  ],
+  "groups": [
+   [
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    3
+   ],
+   [
+    4
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "texts": [
+   "Dadangizning ismi Umarmi?",
+   "Umar —",
+   "«uzoq umr ko'ruvchi» degani.",
+   "Shu ismni joynamozga zar ip bilan qo'lda yozib,",
+   "sovg'a paketida yetkazamiz.",
+   "Dadangiz ismini izohga yozing —",
+   "ma'nosini aytib beramiz."
+  ],
+  "words": [
+   {
+    "w": "Dadangizning",
+    "t": 0.3
+   },
+   {
+    "w": "ismi",
+    "t": 1.091
+   },
+   {
+    "w": "Umarmi?",
+    "t": 1.487
+   },
+   {
+    "w": "Umar",
+    "t": 2.7
+   },
+   {
+    "w": "—",
+    "t": 2.993
+   },
+   {
+    "w": "«uzoq",
+    "t": 3.5
+   },
+   {
+    "w": "umr",
+    "t": 3.873
+   },
+   {
+    "w": "ko'ruvchi»",
+    "t": 4.06
+   },
+   {
+    "w": "degani.",
+    "t": 4.62
+   },
+   {
+    "w": "Shu",
+    "t": 5.58
+   },
+   {
+    "w": "ismni",
+    "t": 5.786
+   },
+   {
+    "w": "joynamozga",
+    "t": 6.198
+   },
+   {
+    "w": "zar",
+    "t": 7.022
+   },
+   {
+    "w": "ip",
+    "t": 7.228
+   },
+   {
+    "w": "bilan",
+    "t": 7.434
+   },
+   {
+    "w": "qo'lda",
+    "t": 7.846
+   },
+   {
+    "w": "yozib,",
+    "t": 8.258
+   },
+   {
+    "w": "sovg'a",
+    "t": 8.92
+   },
+   {
+    "w": "paketida",
+    "t": 9.2
+   },
+   {
+    "w": "yetkazamiz.",
+    "t": 9.76
+   },
+   {
+    "w": "Dadangiz",
+    "t": 10.82
+   },
+   {
+    "w": "ismini",
+    "t": 11.235
+   },
+   {
+    "w": "izohga",
+    "t": 11.65
+   },
+   {
+    "w": "yozing",
+    "t": 12.065
+   },
+   {
+    "w": "—",
+    "t": 12.342
+   },
+   {
+    "w": "ma'nosini",
+    "t": 12.82
+   },
+   {
+    "w": "aytib",
+    "t": 13.353
+   },
+   {
+    "w": "beramiz.",
+    "t": 13.62
+   }
+  ]
+ },
+ {
+  "lat": "Yusuf",
+  "ar": "يوسف",
+  "mean": "Alloh ziyoda qiladi",
+  "clip": [
+   45.0,
+   59.28
+  ],
+  "dur": 15.41,
+  "runs": [
+   [
+    0.3,
+    2.16
+   ],
+   [
+    2.74,
+    3.28
+   ],
+   [
+    3.52,
+    5.38
+   ],
+   [
+    5.78,
+    8.84
+   ],
+   [
+    9.1,
+    10.48
+   ],
+   [
+    10.96,
+    12.62
+   ],
+   [
+    12.96,
+    14.16
+   ]
+  ],
+  "groups": [
+   [
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    3
+   ],
+   [
+    4
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "texts": [
+   "Dadangizning ismi Yusufmi?",
+   "Yusuf —",
+   "«Alloh ziyoda qiladi» degani.",
+   "Shu ismni joynamozga zar ip bilan qo'lda yozib,",
+   "sovg'a paketida yetkazamiz.",
+   "Dadangiz ismini izohga yozing —",
+   "ma'nosini aytib beramiz."
+  ],
+  "words": [
+   {
+    "w": "Dadangizning",
+    "t": 0.3
+   },
+   {
+    "w": "ismi",
+    "t": 1.127
+   },
+   {
+    "w": "Yusufmi?",
+    "t": 1.54
+   },
+   {
+    "w": "Yusuf",
+    "t": 2.74
+   },
+   {
+    "w": "—",
+    "t": 3.1
+   },
+   {
+    "w": "«Alloh",
+    "t": 3.52
+   },
+   {
+    "w": "ziyoda",
+    "t": 3.858
+   },
+   {
+    "w": "qiladi»",
+    "t": 4.365
+   },
+   {
+    "w": "degani.",
+    "t": 4.873
+   },
+   {
+    "w": "Shu",
+    "t": 5.78
+   },
+   {
+    "w": "ismni",
+    "t": 5.984
+   },
+   {
+    "w": "joynamozga",
+    "t": 6.392
+   },
+   {
+    "w": "zar",
+    "t": 7.208
+   },
+   {
+    "w": "ip",
+    "t": 7.412
+   },
+   {
+    "w": "bilan",
+    "t": 7.616
+   },
+   {
+    "w": "qo'lda",
+    "t": 8.024
+   },
+   {
+    "w": "yozib,",
+    "t": 8.432
+   },
+   {
+    "w": "sovg'a",
+    "t": 9.1
+   },
+   {
+    "w": "paketida",
+    "t": 9.376
+   },
+   {
+    "w": "yetkazamiz.",
+    "t": 9.928
+   },
+   {
+    "w": "Dadangiz",
+    "t": 10.96
+   },
+   {
+    "w": "ismini",
+    "t": 11.375
+   },
+   {
+    "w": "izohga",
+    "t": 11.79
+   },
+   {
+    "w": "yozing",
+    "t": 12.205
+   },
+   {
+    "w": "—",
+    "t": 12.482
+   },
+   {
+    "w": "ma'nosini",
+    "t": 12.96
+   },
+   {
+    "w": "aytib",
+    "t": 13.493
+   },
+   {
+    "w": "beramiz.",
+    "t": 13.76
+   }
+  ]
+ },
+ {
+  "lat": "Ibrohim",
+  "ar": "إبراهيم",
+  "mean": "ko'p xalqlarning otasi",
+  "clip": [
+   59.8,
+   74.38
+  ],
+  "dur": 15.71,
+  "runs": [
+   [
+    0.3,
+    2.24
+   ],
+   [
+    2.86,
+    3.52
+   ],
+   [
+    3.9,
+    5.7
+   ],
+   [
+    6.12,
+    9.16
+   ],
+   [
+    9.42,
+    10.78
+   ],
+   [
+    11.28,
+    12.94
+   ],
+   [
+    13.28,
+    14.46
+   ]
+  ],
+  "groups": [
+   [
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    3
+   ],
+   [
+    4
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "texts": [
+   "Dadangizning ismi Ibrohimmi?",
+   "Ibrohim —",
+   "«ko'p xalqlarning otasi» degani.",
+   "Shu ismni joynamozga zar ip bilan qo'lda yozib,",
+   "sovg'a paketida yetkazamiz.",
+   "Dadangiz ismini izohga yozing —",
+   "ma'nosini aytib beramiz."
+  ],
+  "words": [
+   {
+    "w": "Dadangizning",
+    "t": 0.3
+   },
+   {
+    "w": "ismi",
+    "t": 1.076
+   },
+   {
+    "w": "Ibrohimmi?",
+    "t": 1.464
+   },
+   {
+    "w": "Ibrohim",
+    "t": 2.86
+   },
+   {
+    "w": "—",
+    "t": 3.355
+   },
+   {
+    "w": "«ko'p",
+    "t": 3.9
+   },
+   {
+    "w": "xalqlarning",
+    "t": 4.08
+   },
+   {
+    "w": "otasi»",
+    "t": 4.62
+   },
+   {
+    "w": "degani.",
+    "t": 5.16
+   },
+   {
+    "w": "Shu",
+    "t": 6.12
+   },
+   {
+    "w": "ismni",
+    "t": 6.323
+   },
+   {
+    "w": "joynamozga",
+    "t": 6.728
+   },
+   {
+    "w": "zar",
+    "t": 7.539
+   },
+   {
+    "w": "ip",
+    "t": 7.741
+   },
+   {
+    "w": "bilan",
+    "t": 7.944
+   },
+   {
+    "w": "qo'lda",
+    "t": 8.349
+   },
+   {
+    "w": "yozib,",
+    "t": 8.755
+   },
+   {
+    "w": "sovg'a",
+    "t": 9.42
+   },
+   {
+    "w": "paketida",
+    "t": 9.692
+   },
+   {
+    "w": "yetkazamiz.",
+    "t": 10.236
+   },
+   {
+    "w": "Dadangiz",
+    "t": 11.28
+   },
+   {
+    "w": "ismini",
+    "t": 11.695
+   },
+   {
+    "w": "izohga",
+    "t": 12.11
+   },
+   {
+    "w": "yozing",
+    "t": 12.525
+   },
+   {
+    "w": "—",
+    "t": 12.802
+   },
+   {
+    "w": "ma'nosini",
+    "t": 13.28
+   },
+   {
+    "w": "aytib",
+    "t": 13.804
+   },
+   {
+    "w": "beramiz.",
+    "t": 14.067
+   }
+  ]
+ }
+]
