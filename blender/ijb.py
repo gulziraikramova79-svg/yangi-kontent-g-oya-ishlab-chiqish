@@ -352,12 +352,12 @@ def build():
     try:
         sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'
     except Exception: pass
-    sc.view_settings.exposure = 0.0
+    sc.view_settings.exposure = 0.35
     # world: warm room ambient + light haze for the window beams
     w = bpy.data.worlds.get('IJWorld') or bpy.data.worlds.new('IJWorld'); sc.world = w
     w.use_nodes = True; nt = w.node_tree; nt.nodes.clear()
-    bg = nn(nt, 'ShaderNodeBackground', (0, 0)); bg.inputs['Color'].default_value = srgb('#e6dac6'); bg.inputs['Strength'].default_value = 0.55
-    vol = nn(nt, 'ShaderNodeVolumePrincipled', (0, -200)); vol.inputs['Density'].default_value = 0.035; vol.inputs['Anisotropy'].default_value = 0.55
+    bg = nn(nt, 'ShaderNodeBackground', (0, 0)); bg.inputs['Color'].default_value = srgb('#e6dac6'); bg.inputs['Strength'].default_value = 1.1
+    vol = nn(nt, 'ShaderNodeVolumePrincipled', (0, -200)); vol.inputs['Density'].default_value = 0.02; vol.inputs['Anisotropy'].default_value = 0.55
     vol.inputs['Color'].default_value = srgb('#fff1dc')
     out = nn(nt, 'ShaderNodeOutputWorld', (300, 0)); lk(nt, bg.outputs[0], out.inputs['Surface']); lk(nt, vol.outputs[0], out.inputs['Volume'])
     S['world_bg'] = bg; S['world_vol'] = vol
@@ -381,7 +381,7 @@ def build():
     back = simple_mat('VelvetBack', '#2c3d35', 0.85, 0, 1.0, '#5f8f7b')
     m, nt = new_mat('Sky'); em = nn(nt, 'ShaderNodeEmission', (0, 0)); em.inputs['Color'].default_value = srgb('#fff2dc'); em.inputs['Strength'].default_value = 3.5
     o = nn(nt, 'ShaderNodeOutputMaterial', (250, 0)); lk(nt, em.outputs[0], o.inputs['Surface']); sky_m = m
-    m, nt = new_mat('Dust'); em = nn(nt, 'ShaderNodeEmission', (0, 0)); em.inputs['Color'].default_value = srgb('#ffe9c4'); em.inputs['Strength'].default_value = 6.0
+    m, nt = new_mat('Dust'); em = nn(nt, 'ShaderNodeEmission', (0, 0)); em.inputs['Color'].default_value = srgb('#ffe9c4'); em.inputs['Strength'].default_value = 3.0
     o = nn(nt, 'ShaderNodeOutputMaterial', (250, 0)); lk(nt, em.outputs[0], o.inputs['Surface']); dust_m = m
     velvet = velvet_material()
 
@@ -401,7 +401,11 @@ def build():
     lw = curve_shape('LeftWall', [outer, hole], 0.07, plaster)
     lw.rotation_euler = (PI / 2, 0, PI / 2); lw.location = (-1.62, 0, 0)
     # window sky + mullions
-    sky = plane('Sky', sky_m); sky.scale = (2.8, 1.6, 1); sky.rotation_euler = (0, PI / 2, 0); sky.location = (-1.95, 0, 1.5)
+    sky = plane('Sky', sky_m); sky.scale = (2.8, 1.6, 1)
+    for attr in ('visible_shadow', 'visible_volume_scatter'):
+        try: setattr(sky, attr, False)
+        except Exception: pass
+    sky.scale = (2.8, 1.6, 1); sky.rotation_euler = (0, PI / 2, 0); sky.location = (-1.95, 0, 1.5)
     box_obj('Mull1', (0.03, 0.03, 1.9), (-1.6, 0, 1.5), wood)
     box_obj('Mull2', (0.03, 0.95, 0.03), (-1.6, 0, 1.25), wood)
     box_obj('Mull3', (0.03, 0.95, 0.03), (-1.6, 0, 0.56), wood)
@@ -411,7 +415,7 @@ def build():
     # lights: sun through the window, cool fill
     WIN_C = B((-1.55, 1.45, 0.0)); BEAM_T = B((0.05, 0.0, -0.05))
     keyp = B((-1.55 * 1.7, 1.45 * 1.7 + 0.3, 0.0))
-    ld = bpy.data.lights.new('Sun', 'SUN'); ld.energy = 4.2; ld.color = srgb('#ffd6a0')[:3]; ld.angle = math.radians(1.2)
+    ld = bpy.data.lights.new('Sun', 'SUN'); ld.energy = 5.0; ld.color = srgb('#ffd6a0')[:3]; ld.angle = math.radians(1.2)
     sun = link_obj(bpy.data.objects.new('Sun', ld))
     dvec = (BEAM_T - keyp).normalized(); sun.rotation_euler = dvec.to_track_quat('-Z', 'Y').to_euler()
     lf = bpy.data.lights.new('Fill', 'AREA'); lf.energy = 60; lf.size = 2.0; lf.color = srgb('#e2ebff')[:3]
@@ -437,7 +441,7 @@ def build():
     ng.interface.new_socket('Geometry', in_out='INPUT', socket_type='NodeSocketGeometry')
     ng.interface.new_socket('Geometry', in_out='OUTPUT', socket_type='NodeSocketGeometry')
     gi = ng.nodes.new('NodeGroupInput'); go = ng.nodes.new('NodeGroupOutput')
-    m2p = ng.nodes.new('GeometryNodeMeshToPoints'); ico = ng.nodes.new('GeometryNodeMeshIcoSphere'); ico.inputs['Radius'].default_value = 0.0018; ico.inputs['Subdivisions'].default_value = 1
+    m2p = ng.nodes.new('GeometryNodeMeshToPoints'); ico = ng.nodes.new('GeometryNodeMeshIcoSphere'); ico.inputs['Radius'].default_value = 0.0009; ico.inputs['Subdivisions'].default_value = 1
     inst = ng.nodes.new('GeometryNodeInstanceOnPoints'); setm = ng.nodes.new('GeometryNodeSetMaterial'); setm.inputs['Material'].default_value = dust_m
     ng.links.new(gi.outputs[0], m2p.inputs['Mesh']); ng.links.new(m2p.outputs[0], inst.inputs['Points']); ng.links.new(ico.outputs['Mesh'], inst.inputs['Instance'])
     ng.links.new(inst.outputs[0], setm.inputs['Geometry']); ng.links.new(setm.outputs[0], go.inputs[0])
@@ -506,6 +510,24 @@ def build():
     cam = link_obj(bpy.data.objects.new('Cam', cd)); sc.camera = cam; S['cam'] = cam
     set_name(0)
     install_handler()
+
+
+def quality(samples=12, rt=True, vol=True, mb=False, pct=100):
+    sc = bpy.context.scene; ee = sc.eevee
+    sc.render.resolution_percentage = pct
+    ee.taa_render_samples = samples
+    try: ee.use_raytracing = bool(rt)
+    except Exception: pass
+    try:
+        ee.ray_tracing_method = 'SCREEN'; ee.ray_tracing_options.resolution_scale = '2'
+    except Exception: pass
+    sc.render.use_motion_blur = bool(mb)
+    try: ee.volumetric_tile_size = '16'; ee.volumetric_samples = 24
+    except Exception: pass
+    vn = S['world_vol']; w = sc.world
+    out = [n for n in w.node_tree.nodes if n.type == 'OUTPUT_WORLD'][0]
+    for l in list(out.inputs['Volume'].links): w.node_tree.links.remove(l)
+    if vol: w.node_tree.links.new(vn.outputs[0], out.inputs['Volume'])
 
 
 def set_name(k):
@@ -664,6 +686,8 @@ if __name__ == '__main__' and '--' in sys.argv:
     elif args and args[0] == 'test':
         outd = os.path.join(ROOT, 'test'); os.makedirs(outd, exist_ok=True)
         for it in args[1:]:
-            k, t = it.split(':')
-            dt = test_frame(int(k), float(t), os.path.join(outd, f'n{k}_{t}.jpg'))
+            parts = it.split(':'); k, t = parts[0], parts[1]
+            q = [int(x) for x in parts[2:]] if len(parts) > 2 else [12, 1, 1, 0]
+            quality(q[0], q[1], q[2], q[3] if len(q) > 3 else 0)
+            dt = test_frame(int(k), float(t), os.path.join(outd, f'n{k}_{t}_' + '_'.join(map(str, q)) + '.jpg'))
             print(f'IJ_TEST {it} {dt:.2f}s', flush=True)
